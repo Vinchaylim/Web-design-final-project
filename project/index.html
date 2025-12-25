@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0" />
+  <title>FoodStop — Khmer Cuisine</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<!-- Header with Navigation -->
+<header class="navbar">
+  <button class="logo-btn" onclick="scrollToTop()" aria-label="Scroll to top">
+    <img src="images/logo.png" alt="FoodStop Logo" class="logo-img">
+  </button>
+
+  <button class="mobile-menu-btn" aria-label="Menu" aria-expanded="false">☰</button>
+
+  <nav class="nav-menu">
+    <span class="nav-link" onclick="scrollToTop()">Home</span>
+    <span class="nav-link" onclick="scrollToExplore()">Explore</span>
+    <span class="nav-link" onclick="scrollToFeatured()">Feature</span>
+    <span class="nav-link" onclick="scrollToContact()">Contact</span>
+  </nav>
+</header>
+
+<main>
+
+<!-- Hero Section -->
+<section class="hero">
+  <img src="images/banner.jpg" alt="Khmer Food" class="hero-img">
+  <div class="hero-text">
+    <h1>Explore the flavor of Cambodia with FoodStop</h1>
+    <p>From street food to traditional meals, discover authentic Khmer cuisine.</p>
+  </div>
+</section>
+
+<!-- Monthly Feature Section -->
+<section class="featured" id="featured">
+  <h2>Monthly Feature Khmer Food</h2>
+
+  <div class="card-grid">
+    <div class="card">
+      <img src="images/fish amok.jpg" alt="Fish Amok">
+      <h3>Fish Amok</h3>
+      <p>Creamy coconut curry steamed in banana leaves.</p>
+    </div>
+
+    <div class="card">
+      <img src="images/samlar kari.jpg" alt="Samlar Kari">
+      <h3>Salaman beef curry</h3>
+      <p>Traditional Khmer curry with rich spices.</p>
+    </div>
+
+    <div class="card">
+      <img src="images/yaohon.jpg" alt="Yaohon">
+      <h3>Yaohon</h3>
+      <p>Popular Cambodian hot pot enjoyed nationwide.</p>
+    </div>
+  </div>
+</section>
+
+<!-- Locations Section -->
+<section class="locations" id="explore">
+  <h2>Popular Foods by Location</h2>
+
+  <div class="tabs">
+    <button class="tab active" onclick="showLocation('phnompenh', this)">Phnom Penh</button>
+    <button class="tab" onclick="showLocation('siemreap', this)">Siem Reap</button>
+    <button class="tab" onclick="showLocation('battambang', this)">Battambang</button>
+  </div>
+
+  <!-- Phnom Penh -->
+  <div class="tab-content active" id="phnompenh">
+
+    <div class="food-tab">
+      <img src="images/num banh chok.jpg">
+      <div class="food-info">
+        <h4>Num Banh Chok</h4>
+        <p>Fish broth noodles with fresh vegetables.<br><strong>Flavor:</strong> Mild & soothing</p>
+      </div>
+    </div>
+
+    <div class="food-tab">
+      <img src="images/kuy teav.jpg">
+      <div class="food-info">
+        <h4>Kuy Teav</h4>
+        <p>Beef noodle soup rich in umami.<br><strong>Flavor:</strong> Savory & aromatic</p>
+      </div>
+    </div>
+
+    <div class="food-tab">
+      <img src="images/lort cha.jpg">
+      <div class="food-info">
+        <h4>Lort Cha</h4>
+        <p>Stir-fried short rice noodles with beef, greens, and egg.<br>
+        <strong>Flavor:</strong> Savory, garlicky & smoky</p>
+      </div>
+    </div>
+
+    <div class="food-tab">
+      <img src="images/beef lok lak.jpg">
+      <div class="food-info">
+        <h4>Beef Lok Lak</h4>
+        <p>Marinated beef with lime-pepper sauce.<br>
+        <strong>Flavor:</strong> Rich, tangy & peppery</p>
+      </div>
+    </div>
+
+    <div class="food-tab">
+      <img src="images/sach ko ang.jpg">
+      <div class="food-info">
+        <h4>Sach Ko Ang</h4>
+        <p>Char-grilled beef skewers with Khmer spices.<br>
+        <strong>Flavor:</strong> Bold, smoky & savory</p>
+      </div>
+    </div>
+
+  </div>
+
+    <!-- Siem Reap -->
+<div class="tab-content" id="siemreap">
+
+  <div class="food-tab">
+    <img src="images/plea sach ko.jpg">
+    <div class="food-info">
+      <h4>Plea Sach Ko</h4>
+      <p>Beef salad with lime, herbs and roasted rice.<br>
+      <strong>Flavor:</strong> Tangy & aromatic</p>
+    </div>
+  </div>
+
+  <div class="food-tab">
+    <img src="images/ah kao thnaot.jpg">
+    <div class="food-info">
+      <h4>Ah Kao Thnaot</h4>
+      <p>Creamy soft and a sweet Khmer delight.<br>
+      <strong>Flavor:</strong> Sweet & creamy</p>
+    </div>
+  </div>
+
+  <div class="food-tab">
+    <img src="images/grilled frog.jpg">
+    <div class="food-info">
+      <h4>Grilled Frog</h4>
+      <p>Char-grilled frog legs with spices.<br>
+      <strong>Flavor:</strong> Smoky & juicy</p>
+    </div>
+  </div>
+
+  
+
+  <div class="food-tab">
+    <img src="images/grilled fish with mango fish sauce.jpg">
+    <div class="food-info">
+      <h4>Grilled Fish with Mango Sauce</h4>
+      <p>Freshly grilled fish topped with sweet and tangy mango sauce.<br>
+      <strong>Flavor:</strong> Sweet, tangy & smoky</p>
+    </div>
+  </div>
+
+  <div class="food-tab">
+    <img src="images/prahok ang.jpg">
+    <div class="food-info">
+      <h4>Prahok Ang</h4>
+      <p>Grilled fermented fish paste served with fresh vegetables.<br>
+      <strong>Flavor:</strong> Pungent, salty & savory</p>
+    </div>
+  </div>
+
+  <div class="food-tab">
+    <img src="images/fish amok.jpg">
+    <div class="food-info">
+      <h4>Amok Fish</h4>
+      <p>Steamed fish in creamy coconut curry with kroeung paste.<br>
+      <strong>Flavor:</strong> Creamy, aromatic & slightly spicy</p>
+    </div>
+  </div>
+
+</div>
+
+
+ <!-- Battambang -->
+<div class="tab-content" id="battambang">
+
+  <div class="food-tab">
+    <img src="images/mee kola.jpg">
+    <div class="food-info">
+      <h4>Mee Kola</h4>
+      <p>Noodles with peanuts and herbs.<br>
+      <strong>Flavor:</strong> Nutty & savory</p>
+    </div>
+  </div>
+
+  <div class="food-tab">
+    <img src="images/kralan.jpg">
+    <div class="food-info">
+      <h4>Kralan</h4>
+      <p>Sticky rice roasted in bamboo.<br>
+      <strong>Flavor:</strong> Sweet & creamy</p>
+    </div>
+  </div>
+
+  <div class="food-tab">
+    <img src="images/yaohon.jpg">
+    <div class="food-info">
+      <h4>Yaohon</h4>
+      <p>Hot pot with aromatic broth.<br>
+      <strong>Flavor:</strong> Savory & warming</p>
+    </div>
+  </div>
+
+  <!-- New Dishes -->
+  <div class="food-tab">
+    <img src="images/sangvak.jpg">
+    <div class="food-info">
+      <h4>Sangvak</h4>
+      <p>Deep-fried fish mixed with herbs and spices.<br>
+      <strong>Flavor:</strong> Crispy, savory & aromatic</p>
+    </div>
+  </div>
+
+  <div class="food-tab">
+    <img src="images/samlar machu kroeung.jpg">
+    <div class="food-info">
+      <h4>Samlar Machu Kroeung</h4>
+      <p>Sour soup with fish and kroeung paste.<br>
+      <strong>Flavor:</strong> Sour & refreshing</p>
+    </div>
+  </div>
+
+</div>
+
+
+</section>
+</main>
+
+<footer class="footer" id="contact">
+  <div class="footer-container">
+
+    <!-- Brand -->
+    <div class="footer-brand">
+      <div class="footer-logo-box">
+  <img src="images/logo.png" alt="FoodStop Logo" class="footer-logo-img">
+
+  <span class="footer-logo-title">FOODSTOP</span>
+  <small>SINCE 2025</small>
+</div>
+
+
+      <div class="social-icons">
+        <a href="#" aria-label="Instagram">📷</a>
+        <a href="#" aria-label="Facebook">📘</a>
+        <a href="#" aria-label="X">✖</a>
+        <a href="#" aria-label="LinkedIn">💼</a>
+      </div>
+    </div>
+
+    <!-- Company -->
+    <div class="footer-col">
+      <h4>Company</h4>
+      <a href="#">About us</a>
+      <a href="#">Careers</a>
+      <a href="#">Security</a>
+      <a href="#">Status</a>
+      <a href="#">Terms & privacy</a>
+      <a href="#">Your privacy rights</a>
+    </div>
+
+    <!-- Download -->
+    <div class="footer-col">
+      <h4>Download</h4>
+      <a href="#">iOS & Android</a>
+      <a href="#">Mac & Windows</a>
+      <a href="#">Calendar</a>
+      <a href="#">Web Clipper</a>
+    </div>
+
+    <!-- Resources -->
+    <div class="footer-col">
+      <h4>Resources</h4>
+      <a href="#">Help center</a>
+      <a href="#">Pricing</a>
+      <a href="#">Blog</a>
+      <a href="#">Community</a>
+      <a href="#">Integrations</a>
+      <a href="#">Templates</a>
+      <a href="#">Partner programs</a>
+    </div>
+
+  </div>
+
+  <div class="footer-bottom">
+    © 2025 FoodStop. All rights reserved.
+  </div>
+</footer>
+
+
+<!-- JavaScript -->
+<script>
+  function scrollToTop() {
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  }
+
+  function scrollToExplore() {
+    document.getElementById('explore').scrollIntoView({ behavior: 'smooth' });
+  }
+
+  function scrollToFeatured() {
+    document.getElementById('featured').scrollIntoView({ behavior: 'smooth' });
+  }
+
+  function scrollToContact() {
+    document.getElementById('contact').scrollIntoView({ behavior: 'smooth' });
+  }
+
+  
+  function showLocation(locationId, clickedTab) {
+    document.querySelectorAll('.tab-content').forEach(section => {
+      section.classList.remove('active');
+    });
+
+    document.querySelectorAll('.tab').forEach(tab => {
+      tab.classList.remove('active');
+    });
+
+    document.getElementById(locationId).classList.add('active');
+    clickedTab.classList.add('active');
+  }
+
+  const mobileBtn = document.querySelector('.mobile-menu-btn');
+  const navMenu = document.querySelector('.nav-menu');
+
+  mobileBtn.addEventListener('click', () => {
+    navMenu.classList.toggle('active');
+  });
+</script>
+
+</body>
+</html>
